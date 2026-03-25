@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniTrack - الانضمام إلى مشروع</title>
+    <link rel="stylesheet" href="Design_Project.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🎯</div>
+        <h1>الانضمام إلى مشروع</h1>
+        <p class="subtitle">
+            أدخل رمز المشروع الذي حصلت عليه من قائد الفريق للانضمام
+        </p>
+
+        <form id="joinForm">
+            <div class="form-group">
+                <label>رمز المشروع</label>
+                <input 
+                    type="text" 
+                    id="projectCode" 
+                    placeholder="ABC123"
+                    maxlength="6"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="join-btn">الانضمام الآن</button>
+        </form>
+
+        <div id="errorMessage" class="error-message">
+            ❌ الرمز غير صحيح. يرجى التحقق من الرمز والمحاولة مرة أخرى
+        </div>
+
+        <div id="successMessage" class="success-message">
+            ✅ تم الانضمام بنجاح! جاري التحويل إلى لوحة التحكم...
+        </div>
+
+        <div class="divider">أو</div>
+
+        <div class="info-box">
+            <h3 class="address"></h3>كيف أحصل على رمز المشروع؟
+            <p>
+                اطلب من قائد فريقك مشاركة رمز المشروع أو رابط الدعوة معك. 
+                الرمز يتكون من 6 أحرف وأرقام (مثال: ABC123)
+            </p>
+            
+            <div class="example-codes">
+                <p>أمثلة على رموز المشاريع:</p>
+                <span class="code-sample">ABC123</span>
+                <span class="code-sample">XYZ789</span>
+                <span class="code-sample">PRJ456</span>
+            </div>
+        </div>
+
+        <div class="back-link">
+            <a href="student dashboard.html">← العودة إلى لوحة التحكم</a>
+        </div>
+    </div>
+<script src="simulator_Project.js"></script>
+   
+</body>
+</html>

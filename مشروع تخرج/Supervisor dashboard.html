@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniTrack - لوحة المشرف الأكاديمي</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+   <link rel="stylesheet" href="Design_Supervisor.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>🧑‍🏫 لوحة المشرف الأكاديمي</h1>
+        <button class="logout-btn" onclick="logout()">تسجيل الخروج</button>
+    </nav>
+
+    <div class="container">
+        <!-- قسم البحث -->
+        <div class="search-section">
+            <div class="search-header">
+                <h2>البحث عن المشاريع</h2>
+                <p>ابحث باستخدام رمز المشروع أو اسم المشروع</p>
+            </div>
+            
+            <form class="search-form" id="searchForm">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="أدخل رمز المشروع (مثال: ABC123) أو اسم المشروع"
+                >
+                <button type="submit" class="search-btn">🔍 بحث</button>
+            </form>
+        </div>
+
+        <!-- قائمة المشاريع -->
+        <div id="projectsContainer">
+            <div class="empty-state">
+                <div class="empty-state-icon">🔍</div>
+                <h3>ابحث عن المشاريع لمتابعتها</h3>
+                <p>استخدم خانة البحث في الأعلى للعثور على المشاريع المراد الإشراف عليها</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة تفاصيل المشروع -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div>
+                    <h2 id="modalProjectName" style="color: #FFFFFF; margin-bottom: 8px;">اسم المشروع</h2>
+                    <p id="modalProjectCourse" style="color: #CBB4DB;">المادة / الكلية</p>
+                </div>
+                <button class="close-btn" onclick="closeModal()">×</button>
+            </div>
+
+            <!-- تحليل التقدم -->
+            <div class="analysis-section">
+                <h3>📊 تقدم المشروع الزمني</h3>
+                <div class="progress-info">
+                    <span>التقدم الإجمالي</span>
+                    <span id="modalProgress">75%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="modalProgressBar" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <!-- تحليل مساهمة الطلاب -->
+            <div class="analysis-section">
+                <h3>👥 تحليل مساهمة الطلاب</h3>
+                
+                <div class="chart-container">
+                    <canvas id="contributionChart"></canvas>
+                </div>
+
+                <div class="members-grid" id="membersGrid">
+                    <!-- الأعضاء سيضافون هنا -->
+                </div>
+            </div>
+
+            <!-- ملاحظات المشرف -->
+            <div class="analysis-section notes-section">
+                <h3>📝 ملاحظات المشرف</h3>
+                <textarea id="supervisorNotes" placeholder="أضف ملاحظاتك حول أداء الفريق والمشروع..."></textarea>
+                <button class="save-btn" onclick="saveNotes()">💾 حفظ الملاحظات</button>
+            </div>
+        </div>
+    </div>
+  <!-- زر المشاريع -->
+<button class="projects-btn" onclick="showProjects()">📁 المشاريع</button>
+
+<!-- جدول المشاريع -->
+<section id="projectsSection" class="hidden">
+  <h2>قائمة المشاريع</h2>
+  <table>
+    <tr>
+      <th>اسم المشروع</th>
+      <th>عرض</th>
+    </tr>
+    <tr>
+      <td> مشروع إدارة مختبرات الكيمياء</td>
+      <td><button onclick="showStudents('project1')">فتح</button></td>
+    </tr>
+    <tr>
+      <td>مشروع الرابطة الكيمائية</td>
+      <td><button onclick="showStudents('project2')">فتح</button></td>
+    </tr>
+  </table>
+</section>
+
+<!-- جدول الطلاب -->
+<section id="studentsSection" class="hidden">
+  <h2>تقييم الطلاب</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>اسم الطالب</th>
+        <th>نسبة الإنجاز</th>
+        <th>الالتزام بالوقت</th>
+        <th>التعاون</th>
+        <th>التقييم النهائي</th>
+        <th>التقدير</th>
+      </tr>
+    </thead>
+    <tbody id="studentsTable"></tbody>
+  </table>
+</section>
+
+<script src="simulator_Supervior.js"></script>
+  
+</body>
+</html>

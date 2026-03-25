@@ -1,0 +1,266 @@
+ 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #000000;
+            color: #FFFFFF;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background: #3F165C;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar h1 {
+            font-size: 24px;
+        }
+
+        .navbar-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn-join {
+            padding: 10px 20px;
+            border-radius: 8px;
+            background: #9F66C6;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-join:hover {
+            background: #CBB4DB;
+        }
+
+        .logout-btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            background: #605866;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .stat-card {
+            background: #3F165C;
+            padding: 30px;
+            border-radius: 16px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 24px rgba(159, 102, 198, 0.3);
+        }
+
+        .stat-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .stat-label {
+            color: #CBB4DB;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .stat-value {
+            font-size: 36px;
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+
+        .card {
+            background: #3F165C;
+            padding: 30px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+        }
+
+        .card-title {
+            font-size: 24px;
+            color: #FFFFFF;
+        }
+
+        .contribution-container {
+            margin: 20px 0;
+        }
+
+        .contribution-bar {
+            background: #605866;
+            border-radius: 12px;
+            height: 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contribution-fill {
+            background: linear-gradient(90deg, #9F66C6, #CBB4DB);
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: width 1s;
+            border-radius: 12px;
+        }
+
+        .contribution-text {
+            color: #FFFFFF;
+            font-weight: bold;
+            font-size: 18px;
+            z-index: 1;
+        }
+
+        .tasks-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .task-card {
+            background: #605866;
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .task-card:hover {
+            background: #9F66C6;
+            transform: translateX(-5px);
+        }
+
+        .task-info h3 {
+            color: #FFFFFF;
+            margin-bottom: 8px;
+            font-size: 18px;
+        }
+
+        .task-info p {
+            color: #CBB4DB;
+            font-size: 14px;
+        }
+
+        .task-status {
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .status-completed {
+            background: #9F66C6;
+            color: #FFFFFF;
+        }
+
+        .status-in-progress {
+            background: #CBB4DB;
+            color: #3F165C;
+        }
+
+        .status-not-started {
+            background: #3F165C;
+            color: #CBB4DB;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: #CBB4DB;
+        }
+
+        .empty-state-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        .empty-state h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #FFFFFF;
+        }
+
+        .empty-state p {
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .projects-grid {
+            display: grid;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .project-card {
+            background: #605866;
+            padding: 25px;
+            border-radius: 12px;
+            transition: all 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateX(-5px);
+            background: #3F165C;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+
+        .project-code {
+            background: #9F66C6;
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        .project-title {
+            font-size: 20px;
+            color: #FFFFFF;
+            margin-bottom: 8px;
+        }
+
+        .project-meta {
+            color: #CBB4DB;
+            font-size: 14px;
+        }
+   

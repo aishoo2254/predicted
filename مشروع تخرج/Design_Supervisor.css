@@ -1,0 +1,352 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #000000;
+            color: #FFFFFF;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background: #3F165C;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar h1 {
+            font-size: 24px;
+        }
+
+        .logout-btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            background: #605866;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .search-section {
+            background: #3F165C;
+            padding: 30px;
+            border-radius: 16px;
+            margin-bottom: 30px;
+        }
+
+        .search-header {
+            margin-bottom: 20px;
+        }
+
+        .search-header h2 {
+            color: #FFFFFF;
+            margin-bottom: 10px;
+        }
+
+        .search-header p {
+            color: #CBB4DB;
+            font-size: 14px;
+        }
+
+        .search-form {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 15px;
+        }
+
+        input[type="text"] {
+            padding: 14px;
+            border-radius: 8px;
+            border: none;
+            background: #605866;
+            color: #FFFFFF;
+            font-size: 16px;
+        }
+
+        input::placeholder {
+            color: #CBB4DB;
+        }
+
+        .search-btn {
+            padding: 14px 30px;
+            border-radius: 8px;
+            background: #9F66C6;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .search-btn:hover {
+            background: #CBB4DB;
+        }
+
+        .projects-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .project-card {
+            background: #3F165C;
+            padding: 30px;
+            border-radius: 16px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .project-card:hover {
+            transform: translateX(-5px);
+            box-shadow: 0 8px 24px rgba(159, 102, 198, 0.3);
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 20px;
+        }
+
+        .project-info h3 {
+            font-size: 22px;
+            color: #FFFFFF;
+            margin-bottom: 8px;
+        }
+
+        .project-info p {
+            color: #CBB4DB;
+            font-size: 14px;
+        }
+
+        .project-code {
+            background: #9F66C6;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+        .view-btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            background: #9F66C6;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: all 0.3s;
+        }
+
+        .view-btn:hover {
+            background: #CBB4DB;
+        }
+
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            color: #CBB4DB;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .progress-bar {
+            background: #605866;
+            border-radius: 8px;
+            height: 12px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            background: linear-gradient(90deg, #9F66C6, #CBB4DB);
+            height: 100%;
+            transition: width 1s;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 80px 20px;
+            color: #CBB4DB;
+        }
+
+        .empty-state-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+
+        .empty-state h3 {
+            font-size: 24px;
+            color: #FFFFFF;
+            margin-bottom: 15px;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            overflow-y: auto;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: #3F165C;
+            padding: 40px;
+            border-radius: 16px;
+            max-width: 900px;
+            width: 90%;
+            margin: 40px 20px;
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 30px;
+        }
+
+        .close-btn {
+            background: #605866;
+            border: none;
+            color: #FFFFFF;
+            font-size: 24px;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+        }
+
+        .analysis-section {
+            background: #605866;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .analysis-section h3 {
+            color: #FFFFFF;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .members-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .member-card {
+            background: #3F165C;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .member-card h4 {
+            color: #FFFFFF;
+            margin-bottom: 10px;
+        }
+
+        .contribution-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: conic-gradient(#9F66C6 0%, #9F66C6 var(--progress), #605866 var(--progress), #605866 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 15px auto;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .notes-section {
+            margin-top: 20px;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 120px;
+            padding: 15px;
+            border-radius: 8px;
+            border: none;
+            background: #3F165C;
+            color: #FFFFFF;
+            font-size: 16px;
+            resize: vertical;
+        }
+
+        .save-btn {
+            margin-top: 15px;
+            padding: 12px 30px;
+            border-radius: 8px;
+            background: #9F66C6;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .chart-container {
+            background: #3F165C;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+.hidden {
+  display: none;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+}
+
+th {
+  background-color: #6a1b9a;
+  color: white;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #8e24aa;
+  color: white;
+}
+
+.grade-excellent { color: green; }
+.grade-verygood { color: #4caf50; }
+.grade-good { color: orange; }
+.grade-poor { color: red; }

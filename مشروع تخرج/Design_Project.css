@@ -1,0 +1,181 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #000000;
+            color: #FFFFFF;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .join-container {
+            background: #3F165C;
+            padding: 40px;
+            border-radius: 16px;
+            width: 500px;
+            box-shadow: 0 8px 32px rgba(159, 102, 198, 0.3);
+        }
+
+        .logo {
+            text-align: center;
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #CBB4DB;
+            margin-bottom: 30px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            color: #CBB4DB;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 16px;
+            border-radius: 8px;
+            border: none;
+            background: #605866;
+            color: #FFFFFF;
+            font-size: 20px;
+            text-align: center;
+            letter-spacing: 4px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        input::placeholder {
+            color: #CBB4DB;
+            letter-spacing: 2px;
+            font-weight: normal;
+        }
+
+        .join-btn {
+            width: 100%;
+            padding: 16px;
+            border-radius: 8px;
+            border: none;
+            background: #9F66C6;
+            color: #FFFFFF;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .join-btn:hover {
+            background: #CBB4DB;
+            transform: scale(1.02);
+        }
+
+        .error-message {
+            background: rgba(255, 107, 107, 0.2);
+            border: 2px solid #FF6B6B;
+            color: #FF6B6B;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            display: none;
+            text-align: center;
+        }
+
+        .success-message {
+            background: rgba(159, 102, 198, 0.2);
+            border: 2px solid #9F66C6;
+            color: #9F66C6;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            display: none;
+            text-align: center;
+        }
+
+        .divider {
+            text-align: center;
+            margin: 30px 0;
+            color: #CBB4DB;
+        }
+
+        .info-box {
+            background: #605866;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 25px;
+        }
+
+        .info-box h3 {
+            color: #9F66C6;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .info-box p {
+            color: #CBB4DB;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .address{
+            color: #cfcfd2;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .back-link a {
+            color: #9F66C6;
+            text-decoration: none;
+        }
+
+        .back-link a:hover {
+            text-decoration: underline;
+        }
+
+        .example-codes {
+            background: #3F165C;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        .example-codes p {
+            color: #b9b9ba;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .code-sample {
+            background: #605866;
+            padding: 8px 12px;
+            border-radius: 6px;
+            display: inline-block;
+            color: #dddbde;
+            font-weight: bold;
+            margin: 5px;
+            letter-spacing: 2px;
+        }

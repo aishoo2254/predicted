@@ -1,0 +1,227 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ 
+        }
+
+        body {
+          background: linear-gradient(
+            180deg,
+    #2b163f 0%,
+
+    #1a0f24 50%,
+
+    #120b1a 100%
+
+  );
+            color: #FFFFFF;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 28px;
+            color: #FFFFFF;
+
+        }
+.login-header {
+  text-align: center;
+  margin-bottom: 25px;
+  margin-top: 200px;
+}
+
+.logo {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.login-title {
+  color: #FFFFFF;
+  font-size: 26px;
+  
+}
+
+        .logo {
+            text-align: center;
+            font-size: 48px;
+      
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            color: #CBB4DB;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        input[type="email"],
+        input[type="password"],
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            background: #605866;
+            color: #FFFFFF;
+            font-size: 16px;
+        }
+
+        input::placeholder {
+            color: #CBB4DB;
+        }
+
+        .role-selection {
+            margin: 20px 0;
+        }
+
+        .role-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .role-btn {
+            padding: 12px;
+            border-radius: 8px;
+            border: 2px solid transparent;
+            background: #605866;
+            color: #FFFFFF;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 16px;
+        }
+
+        .role-btn:hover {
+            transform: translateX(-5px);
+            background: #9F66C6;
+        }
+
+        .role-btn.active {
+            background: #9F66C6;
+            border-color: #CBB4DB;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            border-radius: 8px;
+            border: none;
+            background: #9F66C6;
+            color: #FFFFFF;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #CBB4DB;
+            transform: scale(1.02);
+        }
+
+        .footer-text {
+            text-align: center;
+            margin-top: 20px;
+            color: #CBB4DB;
+            font-size: 14px;
+        }
+
+        .footer-text a {
+            color: #9F66C6;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .footer-text a:hover {
+            text-decoration: underline;
+        }
+ /* ===== قسم التعريف ===== */
+.intro-box {
+  text-align: center;
+  padding: 60px 20px 40px;
+  color: #FFFFFF;
+}
+
+.platform-title {
+  font-size: 42px;
+  font-weight: bold;
+  color: #f7f2fa;
+  margin-bottom: 15px;
+}
+
+.platform-desc {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  color: #e1d6e9;
+  font-size: 18px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+
+/* ===== مربعات المميزات ===== */
+.features-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.feature-card {
+  width: 90%;
+  max-width: 500px;
+  padding: 20px;
+  background: rgba(159, 102, 198, 0.15); /* بنفسجي شفاف */
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(203, 180, 219, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card h3 {
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+
+.feature-card p {
+  color: #CBB4DB;
+  font-size: 15px;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(159, 102, 198, 0.3);
+}
+/* زر ابدأ */
+.start-btn {
+  background: linear-gradient(135deg, #9F66C6, #7A4BA0);
+  color: #fff;
+  border: none;
+  padding: 16px 50px;
+  font-size: 18px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.center-btn {
+  display: block;
+  margin: 0 auto;
+}
+
+.start-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(159, 102, 198, 0.4);
+}
+
+

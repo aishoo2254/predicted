@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniTrack - لوحة قائد الفريق</title>
+    <link rel="stylesheet" href="Design_Leader.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>👔 لوحة قائد الفريق</h1>
+        <button class="logout-btn" onclick="logout()">تسجيل الخروج</button>
+    </nav>
+  <div class="container">
+  
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab('create')">إنشاء مشروع</button>
+            <button class="tab-btn" onclick="switchTab('projects')">مشاريعي</button>
+            <button class="tab-btn" onclick="switchTab('tasks')">توزيع المهام</button>
+        </div> 
+
+        <!-- تبويب إنشاء مشروع -->
+        <div id="create" class="tab-content active">
+            <div class="card">
+                <h2 style="margin-bottom: 25px; color: #FFFFFF;">إنشاء مشروع جديد</h2>
+                
+                <form id="createProjectForm">
+                    <div class="form-group">
+                        <label>اسم المشروع</label>
+                        <input type="text" id="projectName" placeholder="نظام إدارة المكتبة الذكي" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>وصف المشروع</label>
+                        <textarea id="projectDesc" placeholder="تطوير نظام متكامل لإدارة المكتبات الجامعية..." required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>المادة / الكلية</label>
+                        <input type="text" id="projectCourse" placeholder="هندسة البرمجيات - كلية الحاسب" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>تاريخ التسليم النهائي</label>
+                        <input type="date" id="projectDeadline" required>
+                    </div>
+
+                    <button type="submit" class="btn-primary">إنشاء المشروع</button>
+                </form>
+
+                <div id="inviteBox" class="invite-box" style="display: none;">
+                    <h3 style="color: #CBB4DB; margin-bottom: 15px;">✅ تم إنشاء المشروع بنجاح!</h3>
+                    
+                    <p style="color: #CBB4DB; margin-bottom: 10px;">رمز المشروع:</p>
+                    <div class="invite-code" id="projectCode">ABC123</div>
+                    
+                    <p style="color: #CBB4DB; margin-bottom: 10px;">رابط الدعوة:</p>
+                    <div class="invite-link" id="inviteLink">https://unitrack.edu/join?code=ABC123</div>
+                    
+                    <button class="copy-btn" onclick="copyCode()">📋 نسخ الرمز</button>
+                    <button class="copy-btn" onclick="copyLink()">🔗 نسخ الرابط</button>
+                    
+                    <p style="color: #9F66C6; margin-top: 15px; font-size: 14px;">
+                        💡 شارك هذا الرمز أو الرابط مع أعضاء فريقك للانضمام
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- تبويب مشاريعي -->
+        <div id="projects" class="tab-content">
+            <div class="alert">
+                <span style="font-size: 30px;">⚠️</span>
+                <p style="font-size: 16px;">هناك مهام متأخرة تحتاج متابعة في مشروع "نظام إدارة المكتبة"</p>
+            </div>
+
+            <div class="projects-list" id="projectsList">
+                <!-- المشاريع ستضاف هنا ديناميكياً -->
+            </div>
+        </div>
+
+        <!-- تبويب توزيع المهام -->
+        <div id="tasks" class="tab-content">
+            <div class="card">
+                <h2 style="margin-bottom: 25px; color: #FFFFFF;">أعضاء الفريق</h2>
+                <div class="members-list" id="membersList">
+                    <!-- الأعضاء سيضافون هنا -->
+                </div>
+                
+                <button class="btn-primary" style="margin-top: 20px;" onclick="openTaskModal()">
+                    ➕ إضافة مهمة جديدة
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- نافذة منبثقة لإضافة مهمة -->
+    <div id="taskModal" class="modal">
+        <div class="modal-content">
+            <h2 style="margin-bottom: 20px;">إضافة مهمة جديدة</h2>
+            
+            <form id="taskForm" class="task-form">
+                <div class="form-group">
+                    <label>عنوان المهمة</label>
+                    <input type="text" id="taskTitle" required>
+                </div>
+
+                <div class="form-group">
+                    <label>نوع المهمة</label>
+                    <select id="taskType" onchange="suggestMember()">
+                        <option value="research">بحث</option>
+                        <option value="design">تصميم</option>
+                        <option value="coding">برمجة</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>موعد التسليم</label>
+                    <input type="date" id="taskDeadline" required>
+                </div>
+
+                <div class="form-group">
+                    <label>تعيين المهمة إلى</label>
+                    <select id="taskAssignee">
+                        <!-- الأعضاء سيضافون هنا -->
+                    </select>
+                </div>
+
+                <div class="suggested-member" id="suggestion">
+                    💡 <strong>اقتراح ذكي:</strong> العضو المقترح: فاطمة (معدل إنجاز 92%)
+                </div>
+
+                <div style="display: flex; gap: 10px;">
+                    <button type="submit" class="btn-primary">إنشاء المهمة</button>
+                    <button type="button" class="btn-primary" style="background: #605866;" onclick="closeTaskModal()">إلغاء</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+         <script src="simulator_Leader.js"></script>
+    </script>
+</body>
+</html>

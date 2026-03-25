@@ -1,0 +1,288 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #000000;
+            color: #FFFFFF;
+            min-height: 100vh;
+        }
+
+        .navbar {
+            background: #3F165C;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar h1 {
+            font-size: 24px;
+        }
+
+        .logout-btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            background: #605866;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .tab-btn {
+            padding: 12px 24px;
+            border-radius: 8px;
+            background: #3F165C;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .tab-btn.active {
+            background: #9F66C6;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .card {
+            background: #3F165C;
+            padding: 30px;
+            border-radius: 16px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            color: #CBB4DB;
+            margin-bottom: 8px;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            background: #605866;
+            color: #FFFFFF;
+            font-size: 16px;
+        }
+
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .btn-primary {
+            padding: 14px 30px;
+            border-radius: 8px;
+            background: #9F66C6;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            background: #CBB4DB;
+            transform: scale(1.02);
+        }
+
+        .invite-box {
+            background: #605866;
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .invite-code {
+            background: #3F165C;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: #9F66C6;
+            margin: 15px 0;
+            letter-spacing: 2px;
+        }
+
+        .invite-link {
+            background: #3F165C;
+            padding: 12px;
+            border-radius: 8px;
+            color: #CBB4DB;
+            word-break: break-all;
+            margin: 10px 0;
+        }
+
+        .copy-btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            background: #9F66C6;
+            color: #FFFFFF;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .projects-list {
+            display: grid;
+            gap: 20px;
+        }
+
+        .project-card {
+            background: #605866;
+            padding: 25px;
+            border-radius: 12px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .project-card:hover {
+            transform: translateX(-5px);
+            background: #3F165C;
+        }
+
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+
+        .project-title {
+            font-size: 20px;
+            color: #FFFFFF;
+            margin-bottom: 8px;
+        }
+
+        .project-code {
+            background: #9F66C6;
+            padding: 5px 12px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .progress-bar {
+            background: #3F165C;
+            border-radius: 8px;
+            height: 12px;
+            overflow: hidden;
+            margin-top: 15px;
+        }
+
+        .progress-fill {
+            background: linear-gradient(90deg, #9F66C6, #CBB4DB);
+            height: 100%;
+            transition: width 1s;
+        }
+
+        .alert {
+            background: linear-gradient(135deg, #9F66C6, #3F165C);
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .members-list {
+            display: grid;
+            gap: 15px;
+        }
+
+        .member-card {
+            background: #605866;
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .member-info h3 {
+            color: #FFFFFF;
+            margin-bottom: 5px;
+        }
+
+        .member-info p {
+            color: #CBB4DB;
+            font-size: 14px;
+        }
+
+        .contribution-badge {
+            background: #9F66C6;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: #3F165C;
+            padding: 40px;
+            border-radius: 16px;
+            max-width: 500px;
+            width: 90%;
+        }
+
+        .task-form {
+            margin-top: 20px;
+        }
+
+        .suggested-member {
+            background: #9F66C6;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+   
